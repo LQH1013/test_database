@@ -6,7 +6,7 @@ app.get("/",(req,res)=>(
   res.send("hello world!")
 ))
 
-app.get("/user",()=>{
+app.get("/user",(req,res)=>{
   res.send("my the lddqz!")
 })
 
